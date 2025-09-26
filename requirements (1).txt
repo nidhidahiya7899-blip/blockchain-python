@@ -1,0 +1,2 @@
+streamlit==1.26.1
+dataclasses==0.6
